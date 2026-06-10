@@ -66,9 +66,7 @@ Date: ${new Date().toISOString()}
     fs.appendFileSync("logs.txt", log);
 
     res.send(`
-      <h1>Site OK 👍</h1>
-      <p>Votre visite a été enregistrée</p>
-      <a href="/logs.html">Voir les logs</a>
+      <h1>Coucou (:</h1>
     `);
   } catch (e) {
     console.error(e);
