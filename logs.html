@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Logs</title>
+  <style>
+    body { font-family: Arial; background:#111; color:#0f0; padding:20px; }
+    pre { white-space: pre-wrap; }
+  </style>
+</head>
+<body>
+  <h1>Logs visiteurs</h1>
+  <pre id="logs"></pre>
+
+  <script>
+    fetch("/api/logs")
+      .then(res => res.text())
+      .then(data => {
+        document.getElementById("logs").innerText = data;
+      });
+  </script>
+</body>
+</html>
